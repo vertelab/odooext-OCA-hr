@@ -9,7 +9,7 @@
     "Onestein, "
     "Odoo Community Association (OCA)",
     "maintainers": ["Savoir-faire Linux", "luisg123v"],
-    "website": "https://github.com/OCA/hr",
+    "website": "https://vertel.se/apps/odoo-oca-hr/hr_employee_firstname",
     "license": "AGPL-3",
     "category": "Human Resources",
     "summary": "Adds First Name to Employee",

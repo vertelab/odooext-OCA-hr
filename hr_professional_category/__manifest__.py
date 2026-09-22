@@ -5,7 +5,7 @@
     "name": "HR Professional Category",
     "version": "18.0.1.0.0",
     "category": "Human Resources",
-    "website": "https://github.com/OCA/hr",
+    "website": "https://vertel.se/apps/odoo-oca-hr/hr_professional_category",
     "author": "Tecnativa, Odoo Community Association (OCA)",
     "license": "AGPL-3",
     "depends": ["hr_contract"],

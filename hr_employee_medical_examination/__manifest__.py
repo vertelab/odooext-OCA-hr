@@ -8,7 +8,7 @@
     "version": "18.0.1.1.0",
     "license": "AGPL-3",
     "author": "Creu Blanca, Odoo Community Association (OCA)",
-    "website": "https://github.com/OCA/hr",
+    "website": "https://vertel.se/apps/odoo-oca-hr/hr_employee_medical_examination",
     "depends": ["hr"],
     "data": [
         "views/hr_employee_medical_examination_views.xml",

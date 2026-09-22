@@ -4,7 +4,7 @@
     "name": "Employee Calendar Planning",
     "version": "18.0.1.0.1",
     "category": "Human Resources",
-    "website": "https://github.com/OCA/hr",
+    "website": "https://vertel.se/apps/odoo-oca-hr/hr_employee_calendar_planning",
     "author": "Tecnativa,Odoo Community Association (OCA)",
     "license": "AGPL-3",
     "installable": True,

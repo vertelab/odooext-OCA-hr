@@ -7,7 +7,7 @@
     "version": "18.0.1.0.0",
     "category": "Human Resources",
     "author": "Savoir-faire Linux,Odoo Community Association (OCA)",
-    "website": "https://github.com/OCA/hr",
+    "website": "https://vertel.se/apps/odoo-oca-hr/hr_employee_phone_extension",
     "license": "AGPL-3",
     "depends": ["hr"],
     "data": ["views/hr_employee_views.xml", "views/hr_employee_public_views.xml"],

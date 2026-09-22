@@ -7,7 +7,7 @@
     "license": "AGPL-3",
     "category": "Human Resources",
     "author": "Ecosoft, Odoo Community Association (OCA)",
-    "website": "https://github.com/OCA/hr",
+    "website": "https://vertel.se/apps/odoo-oca-hr/hr_department_code",
     "depends": ["hr"],
     "data": ["views/hr_department_views.xml"],
     "installable": True,

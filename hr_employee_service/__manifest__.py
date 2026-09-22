@@ -6,7 +6,7 @@
     "name": "HR Employee Service",
     "version": "18.0.1.0.0",
     "category": "Human Resources",
-    "website": "https://github.com/OCA/hr",
+    "website": "https://vertel.se/apps/odoo-oca-hr/hr_employee_service",
     "author": "CorporateHub, Odoo Community Association (OCA)",
     "license": "AGPL-3",
     "installable": True,

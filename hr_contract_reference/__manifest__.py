@@ -7,7 +7,7 @@
     "author": "Michael Telahun Makonnen, "
     "Fekete Mihai (Forest and Biomass Services Romania), "
     "Odoo Community Association (OCA)",
-    "website": "https://github.com/OCA/hr",
+    "website": "https://vertel.se/apps/odoo-oca-hr/hr_contract_reference",
     "license": "AGPL-3",
     "depends": ["hr_contract"],
     "data": ["data/hr_contract_sequence.xml"],

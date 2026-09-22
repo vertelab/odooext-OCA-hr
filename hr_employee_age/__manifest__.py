@@ -7,7 +7,7 @@
     "license": "AGPL-3",
     "author": "Salton Massally <smassally@idtlabs.sl>, "
     "Odoo Community Association (OCA)",
-    "website": "https://github.com/OCA/hr",
+    "website": "https://vertel.se/apps/odoo-oca-hr/hr_employee_age",
     "category": "Human Resources",
     "summary": "Age field for employee",
     "depends": ["hr"],

@@ -4,7 +4,7 @@
     "version": "18.0.1.0.0",
     "author": "Vauxoo, Odoo Community Association (OCA)",
     "maintainers": ["luisg123v"],
-    "website": "https://github.com/OCA/hr",
+    "website": "https://vertel.se/apps/odoo-oca-hr/hr_employee_second_lastname",
     "license": "AGPL-3",
     "category": "Human Resources",
     "summary": "Split Name in First Name, Father's Last Name and Mother's Last Name",

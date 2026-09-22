@@ -13,7 +13,7 @@
     "OpenSynergy Indonesia, "
     "Camptocamp, "
     "Odoo Community Association (OCA)",
-    "website": "https://github.com/OCA/hr",
+    "website": "https://vertel.se/apps/odoo-oca-hr/hr_employee_id",
     "depends": ["hr"],
     "data": [
         "data/hr_employee_sequence.xml",
