@@ -4,6 +4,17 @@
 
 {
     "name": "HR Employee Service from Contracts",
+    'summary': "Links employees to service contracts.",
+    'description': '''
+HR Employee Service from Contracts
+==================================
+
+    Employee service information & duration based on employee's contracts.
+
+    Features:
+
+        - Extends Odoo: Builds on hr.employee.
+    ''',
     "version": "18.0.1.0.0",
     "category": "Human Resources",
     "website": "https://vertel.se/apps/odoo-oca-hr/hr_employee_service_contract",

@@ -4,6 +4,18 @@
 
 {
     "name": "Employee Phone Extension",
+    'summary': "Adds phone extensions to employees.",
+    'description': '''
+Employee Phone Extension
+========================
+
+    Adds phone extensions to employees.
+
+    Features:
+
+        - UI Integration: Extends 2 view(s) in the Odoo interface.
+        - Extends Odoo: Builds on hr.employee.base.
+    ''',
     "version": "18.0.1.0.0",
     "category": "Human Resources",
     "author": "Savoir-faire Linux,Odoo Community Association (OCA)",
